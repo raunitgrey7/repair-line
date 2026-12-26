@@ -1,7 +1,8 @@
+$ repair-line run
 
 V01 Anita Rao, refrigerator, 09-11
-  agent    Hello Anita, this is the repair service about your refrigerator, tomorrow 9 to 11 AM. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 
-to reschedule.
+  agent    Hello Anita, this is the repair service about your refrigerator, tomorrow 9 to 11 AM. Press 1 to confirm tomorrow's 
+visit, 2 to cancel, 3 to reschedule.
   customer presses 7
   agent    That key is not an option. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
   customer presses 1
@@ -14,16 +15,16 @@ V02 Rakesh Yadav, washing machine, 09-11
   customer does not answer
 
 V03 Farah Khan, air conditioner, 09-11
-  agent    Hello Farah, this is the repair service about your air conditioner, tomorrow 9 to 11 AM. Press 1 to confirm tomorrow's visit, 2 to cancel, 
-3 to reschedule.
+  agent    Hello Farah, this is the repair service about your air conditioner, tomorrow 9 to 11 AM. Press 1 to confirm 
+tomorrow's visit, 2 to cancel, 3 to reschedule.
   customer presses 1
   agent    Thank you. What is wrong with the air conditioner, which landmark is near your home, and does 9 to 11 AM suit you?
   customer Actually, I will not be home
   agent    Understood, no technician will come tomorrow. A colleague will call you to find another day.
 
 V04 Vikram Shah, washing machine, 11-13
-  agent    Hello Vikram, this is the repair service about your washing machine, tomorrow 11 AM to 1 PM. Press 1 to confirm tomorrow's visit, 2 to 
-cancel, 3 to reschedule.
+  agent    Hello Vikram, this is the repair service about your washing machine, tomorrow 11 AM to 1 PM. Press 1 to confirm 
+tomorrow's visit, 2 to cancel, 3 to reschedule.
   customer presses 3
   agent    Sure. What is wrong with the washing machine, which landmark is near your home, and which time tomorrow suits you?
   customer Water leaks from the door. The house is opposite City Park. Come sometime after lunch, maybe
@@ -32,16 +33,17 @@ cancel, 3 to reschedule.
   agent    I will let a colleague settle this with you. Your current time stays reserved.
 
 V05 Neha Gupta, microwave, 11-13
-  agent    Hello Neha, this is the repair service about your microwave, tomorrow 11 AM to 1 PM. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to
-reschedule.
+  agent    Hello Neha, this is the repair service about your microwave, tomorrow 11 AM to 1 PM. Press 1 to confirm tomorrow's 
+visit, 2 to cancel, 3 to reschedule.
   customer presses 1
   agent    Thank you. What is wrong with the microwave, which landmark is near your home, and does 11 AM to 1 PM suit you?
   customer There is a burning smell coming from the microwave
-  agent    Please switch the appliance off, unplug it and do not use it. I am passing this to a colleague now, who will call you.
+  agent    Please switch the appliance off, unplug it and do not use it. I am passing this to a colleague now, who will call 
+you.
 
 V06 Sanjay Verma, water purifier, 11-13
-  agent    Hello Sanjay, this is the repair service about your water purifier, tomorrow 11 AM to 1 PM. Press 1 to confirm tomorrow's visit, 2 to 
-cancel, 3 to reschedule.
+  agent    Hello Sanjay, this is the repair service about your water purifier, tomorrow 11 AM to 1 PM. Press 1 to confirm 
+tomorrow's visit, 2 to cancel, 3 to reschedule.
   customer presses 1
   agent    Thank you. What is wrong with the water purifier, which landmark is near your home, and does 11 AM to 1 PM suit you?
   customer How much will the repair cost?
@@ -61,8 +63,8 @@ V07 Pooja Mishra, refrigerator, 14-16
   agent    धन्यवाद। टेक्नीशियन कल शाम 4 से 6 बजे आएँगे। नमस्ते।
 
 V08 Deepak Nair, television, 14-16
-  agent    Hello Deepak, this is the repair service about your television, tomorrow 2 to 4 PM. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to 
-reschedule.
+  agent    Hello Deepak, this is the repair service about your television, tomorrow 2 to 4 PM. Press 1 to confirm tomorrow's 
+visit, 2 to cancel, 3 to reschedule.
   customer presses 1
   agent    Thank you. What is wrong with the television, which landmark is near your home, and does 2 to 4 PM suit you?
   customer Do not call me again
@@ -94,4 +96,24 @@ V10 Arjun Mehta, air conditioner, 16-18
 │ V08   │ stop_calls   │        │ Wants no more calls. Decide without phoning if the visit stays.                     │
 └───────┴──────────────┴────────┴─────────────────────────────────────────────────────────────────────────────────────┘
 
-Waiting for a person. Continue with: repair-line review evening-1226-193710
+Waiting for a person. Continue with: repair-line review evening-1226-194147
+
+$ repair-line review evening-1226-194147 --keep V05
+                                               Tomorrow's schedule by technician                                                
+┏━━━━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ technician ┃ slot  ┃ customer      ┃ appliance       ┃ status      ┃ reason                                                  ┃
+┡━━━━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ Imran      │ 09-11 │ Anita Rao     │ refrigerator    │ confirmed   │ Customer confirmed 09-11 by phone.                      │
+│ Imran      │ 14-16 │ Harish Patel  │ refrigerator    │ offered     │ From the waiting list since 21 Dec, asked for 14-16 or  │
+│            │       │               │                 │             │ 16-18, this one was free.                               │
+│ Imran      │ 16-18 │ Thomas George │ air conditioner │ offered     │ From the waiting list since 22 Dec, asked for 16-18,    │
+│            │       │               │                 │             │ this one was free.                                      │
+│ Sunita     │ 09-11 │ Lata Singh    │ washing machine │ offered     │ From the waiting list since 21 Dec, asked for 09-11,    │
+│            │       │               │                 │             │ this one was free.                                      │
+│ Sunita     │ 11-13 │ Neha Gupta    │ microwave       │ confirmed   │ A person decided to keep it (urgent).                   │
+│ Sunita     │ 16-18 │ Arjun Mehta   │ air conditioner │ confirmed   │ Customer confirmed 16-18 by phone.                      │
+│ Joseph     │ 09-11 │ Meera Iyer    │ dishwasher      │ offered     │ From the waiting list since 20 Dec, asked for 09-11 or  │
+│            │       │               │                 │             │ 11-13, this one was free.                               │
+│ Joseph     │ 11-13 │ Sanjay Verma  │ water purifier  │ confirmed   │ Customer confirmed 11-13 by phone.                      │
+│ Joseph     │ 16-18 │ Pooja Mishra  │ refrigerator    │ rescheduled │ Customer moved to 16-18, a technician was free then.    │
+└────────────┴───────┴───────────────┴─────────────────┴─────────────┴─────────────────────────────────────────────────────────┘
