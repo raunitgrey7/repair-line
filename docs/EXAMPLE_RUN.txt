@@ -1,0 +1,97 @@
+
+V01 Anita Rao, refrigerator, 09-11
+  agent    Hello Anita, this is the repair service about your refrigerator, tomorrow 9 to 11 AM. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 
+to reschedule.
+  customer presses 7
+  agent    That key is not an option. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+  customer presses 1
+  agent    Thank you. What is wrong with the refrigerator, which landmark is near your home, and does 9 to 11 AM suit you?
+  customer The fridge is not cooling at all. We are behind Axis Bank in Sector 18, and the time is fine.
+  agent    Thank you. The technician comes tomorrow, 9 to 11 AM. Goodbye.
+
+V02 Rakesh Yadav, washing machine, 09-11
+  customer does not answer
+  customer does not answer
+
+V03 Farah Khan, air conditioner, 09-11
+  agent    Hello Farah, this is the repair service about your air conditioner, tomorrow 9 to 11 AM. Press 1 to confirm tomorrow's visit, 2 to cancel, 
+3 to reschedule.
+  customer presses 1
+  agent    Thank you. What is wrong with the air conditioner, which landmark is near your home, and does 9 to 11 AM suit you?
+  customer Actually, I will not be home
+  agent    Understood, no technician will come tomorrow. A colleague will call you to find another day.
+
+V04 Vikram Shah, washing machine, 11-13
+  agent    Hello Vikram, this is the repair service about your washing machine, tomorrow 11 AM to 1 PM. Press 1 to confirm tomorrow's visit, 2 to 
+cancel, 3 to reschedule.
+  customer presses 3
+  agent    Sure. What is wrong with the washing machine, which landmark is near your home, and which time tomorrow suits you?
+  customer Water leaks from the door. The house is opposite City Park. Come sometime after lunch, maybe
+  agent    Which of these times should I book: 9 to 11 AM, 2 to 4 PM, 4 to 6 PM?
+  customer Not sure yet, whenever you can
+  agent    I will let a colleague settle this with you. Your current time stays reserved.
+
+V05 Neha Gupta, microwave, 11-13
+  agent    Hello Neha, this is the repair service about your microwave, tomorrow 11 AM to 1 PM. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to
+reschedule.
+  customer presses 1
+  agent    Thank you. What is wrong with the microwave, which landmark is near your home, and does 11 AM to 1 PM suit you?
+  customer There is a burning smell coming from the microwave
+  agent    Please switch the appliance off, unplug it and do not use it. I am passing this to a colleague now, who will call you.
+
+V06 Sanjay Verma, water purifier, 11-13
+  agent    Hello Sanjay, this is the repair service about your water purifier, tomorrow 11 AM to 1 PM. Press 1 to confirm tomorrow's visit, 2 to 
+cancel, 3 to reschedule.
+  customer presses 1
+  agent    Thank you. What is wrong with the water purifier, which landmark is near your home, and does 11 AM to 1 PM suit you?
+  customer How much will the repair cost?
+  agent    I do not know that. I am passing your question to a colleague.
+  agent    What is wrong with the water purifier?
+  customer The purifier makes a loud noise, we live next to the metro station gate 2, same time is ok
+  agent    Thank you. The technician comes tomorrow, 11 AM to 1 PM. Goodbye.
+
+V07 Pooja Mishra, refrigerator, 14-16
+  agent    नमस्ते Pooja, आपके फ्रिज की मरम्मत कल दोपहर 2 से 4 बजे के लिए तय है। कल की विज़िट पक्की करने के लिए 1, रद्द करने के लिए 2, समय बदलने के लिए 3 दबाएँ।
+  customer presses 3
+  agent    ज़रूर। फ्रिज में क्या खराबी है, घर के पास कौन सी पहचान की जगह है, और कल कौन सा समय ठीक रहेगा?
+  customer फ्रिज से पानी टपक रहा है, घर शिव मंदिर के पास है, सुबह ग्यारह से एक के बीच आइए
+  agent    सुबह 11 से दोपहर 1 बजे का समय भर चुका है।
+  agent    इनमें से कौन सा समय रखूँ: सुबह 9 से 11 बजे, दोपहर 2 से 4 बजे, शाम 4 से 6 बजे?
+  customer ठीक है, चार से छह बजे आ जाइए
+  agent    धन्यवाद। टेक्नीशियन कल शाम 4 से 6 बजे आएँगे। नमस्ते।
+
+V08 Deepak Nair, television, 14-16
+  agent    Hello Deepak, this is the repair service about your television, tomorrow 2 to 4 PM. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to 
+reschedule.
+  customer presses 1
+  agent    Thank you. What is wrong with the television, which landmark is near your home, and does 2 to 4 PM suit you?
+  customer Do not call me again
+  agent    Understood. We will not call you again. Goodbye.
+
+V09 Kavita Joshi, geyser, 16-18
+  agent    नमस्ते Kavita, आपके गीज़र की मरम्मत कल शाम 4 से 6 बजे के लिए तय है। कल की विज़िट पक्की करने के लिए 1, रद्द करने के लिए 2, समय बदलने के लिए 3 दबाएँ।
+  customer presses 2
+  agent    आपकी विज़िट बिना किसी शुल्क के रद्द कर दी गई है। बताने के लिए धन्यवाद।
+
+V10 Arjun Mehta, air conditioner, 16-18
+  agent    नमस्ते Arjun, आपके एसी की मरम्मत कल शाम 4 से 6 बजे के लिए तय है। कल की विज़िट पक्की करने के लिए 1, रद्द करने के लिए 2, समय बदलने के लिए 3 दबाएँ।
+  customer presses 1
+  agent    धन्यवाद। एसी में क्या खराबी है, घर के पास कौन सी पहचान की जगह है, और क्या शाम 4 से 6 बजे का समय ठीक है?
+  customer क्या मैं यूपीआई से पैसे दे सकता हूँ?
+  agent    हाँ, आप UPI के माध्यम से भुगतान कर सकते हैं।
+  agent    एसी में क्या खराबी है?
+  customer एसी ठंडा नहीं कर रहा, घर डीएवी स्कूल के सामने है, समय ठीक है
+  agent    धन्यवाद। टेक्नीशियन कल शाम 4 से 6 बजे आएँगे। नमस्ते।
+                                                   Cases for a human                                                   
+┏━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ visit ┃ kind         ┃ urgent ┃ reason                                                                              ┃
+┡━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ V05   │ urgent       │ YES    │ Possible danger, call at once: "There is a burning smell coming from the microwave" │
+│ V02   │ no_answer    │        │ No answer after 2 calls, so the visit is not confirmed.                             │
+│ V03   │ new_date     │        │ Not at home tomorrow, needs another day.                                            │
+│ V04   │ unclear_slot │        │ No clear time given, last words: "Not sure yet, whenever you can"                   │
+│ V06   │ question     │        │ Not in the FAQ: "How much will the repair cost?"                                    │
+│ V08   │ stop_calls   │        │ Wants no more calls. Decide without phoning if the visit stays.                     │
+└───────┴──────────────┴────────┴─────────────────────────────────────────────────────────────────────────────────────┘
+
+Waiting for a person. Continue with: repair-line review evening-1226-193710

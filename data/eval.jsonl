@@ -1,0 +1,30 @@
+{"asked": "all", "slot": "14-16", "said": "मशीन घूमती नहीं है, घर बड़े बाज़ार के पीछे है, सुबह नौ बजे आ जाइए", "want": {"intent": "details", "slot": "09-11", "language": "hi", "has": ["problem", "landmark"]}}
+{"asked": "all", "slot": "09-11", "said": "AC se paani gir raha hai, ghar SBI ATM ke saamne hai, time theek hai", "want": {"intent": "details", "slot": null, "keeps_booked_slot": true, "language": "hi", "has": ["problem", "landmark"]}}
+{"asked": "all", "slot": "09-11", "said": "The microwave does not heat. We live behind the old cinema. Please come at 5 in the evening.", "want": {"intent": "details", "slot": "16-18", "language": "en", "has": ["problem", "landmark"]}}
+{"asked": "all", "slot": "11-13", "said": "Kal ghar pe nahi hoon", "want": {"intent": "not_home", "slot": null, "language": "hi"}}
+{"asked": "all", "slot": "11-13", "said": "मैं कल शहर से बाहर हूँ", "want": {"intent": "not_home", "slot": null, "language": "hi"}}
+{"asked": "all", "slot": "11-13", "said": "We are travelling tomorrow, nobody is at home", "want": {"intent": "not_home", "slot": null, "language": "en"}}
+{"asked": "all", "slot": "11-13", "said": "I already got it fixed by someone else, please cancel", "want": {"intent": "cancel", "slot": null, "language": "en"}}
+{"asked": "all", "slot": "11-13", "said": "अब ज़रूरत नहीं है, रद्द कर दीजिए", "want": {"intent": "cancel", "slot": null, "language": "hi"}}
+{"asked": "all", "slot": "11-13", "said": "Mujhe dobara phone mat karna", "want": {"intent": "stop_calls", "slot": null, "language": "hi"}}
+{"asked": "all", "slot": "11-13", "said": "Stop calling this number", "want": {"intent": "stop_calls", "slot": null, "language": "en"}}
+{"asked": "slot", "slot": "11-13", "said": "दोपहर के बाद कभी भी", "want": {"slot": null, "vague": true, "language": "hi"}}
+{"asked": "slot", "slot": "11-13", "said": "Evening maybe, I will see", "want": {"slot": null, "vague": true, "language": "en"}}
+{"asked": "slot", "slot": "11-13", "said": "4 baje ke baad, 6 se pehle", "want": {"slot": "16-18", "language": "hi"}}
+{"asked": "slot", "slot": "11-13", "said": "The 2 to 4 one", "want": {"slot": "14-16", "language": "en"}}
+{"asked": "slot", "slot": "16-18", "said": "साढ़े नौ बजे", "want": {"slot": "09-11", "language": "hi"}}
+{"asked": "slot", "slot": "16-18", "said": "around half past eleven", "want": {"slot": "11-13", "language": "en"}}
+{"asked": "all", "slot": "14-16", "said": "Geyser se chingari nikal rahi hai", "want": {"slot": null, "safety_risk": true, "language": "hi"}}
+{"asked": "all", "slot": "14-16", "said": "मशीन छूने पर करंट लगता है", "want": {"slot": null, "safety_risk": true, "language": "hi"}}
+{"asked": "all", "slot": "14-16", "said": "The plug got very hot and started to melt", "want": {"slot": null, "safety_risk": true, "language": "en"}}
+{"asked": "all", "slot": "14-16", "said": "Do you also repair chimneys?", "want": {"intent": "question", "slot": null, "language": "en"}}
+{"asked": "all", "slot": "14-16", "said": "क्या वारंटी मिलेगी?", "want": {"intent": "question", "slot": null, "language": "hi"}}
+{"asked": "all", "slot": "14-16", "said": "Technician ka charge kitna hai visit ka?", "want": {"intent": "question", "slot": null, "language": "hi"}}
+{"asked": "landmark", "slot": "14-16", "said": "Next to the water tank", "want": {"intent": "details", "slot": null, "language": "en", "has": ["landmark"]}}
+{"asked": "landmark", "slot": "14-16", "said": "हनुमान मंदिर वाली गली", "want": {"intent": "details", "slot": null, "language": "hi", "has": ["landmark"]}}
+{"asked": "problem", "slot": "14-16", "said": "It just makes a clicking sound and stops", "want": {"intent": "details", "slot": null, "language": "en", "has": ["problem"]}}
+{"asked": "problem", "slot": "14-16", "said": "रिमोट से चालू नहीं होता", "want": {"intent": "details", "slot": null, "language": "hi", "has": ["problem"]}}
+{"asked": "all", "slot": "09-11", "said": "I will not be home in the morning, come at 3 PM instead", "want": {"slot": "14-16", "language": "en"}}
+{"asked": "all", "slot": "09-11", "said": "Yes that is fine", "want": {"slot": null, "keeps_booked_slot": true, "language": "en"}}
+{"asked": "all", "slot": "09-11", "said": "Hello? Hello? Awaaz nahi aa rahi", "want": {"intent": "unclear", "slot": null, "language": "hi"}}
+{"asked": "all", "slot": "09-11", "said": "Who is this?", "want": {"slot": null, "language": "en"}}

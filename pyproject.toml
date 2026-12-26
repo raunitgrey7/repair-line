@@ -1,0 +1,47 @@
+[project]
+name = "repair-line"
+version = "0.1.0"
+description = "Three agents that confirm tomorrow's repair visits by phone"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.7.1",
+    "langchain-ollama>=1.2.0",
+    "langgraph>=1.3.6",
+    "langgraph-checkpoint-postgres>=3.3.0",
+    "langsmith>=0.18.3",
+    "numpy>=2.5.5",
+    "psycopg[binary,pool]>=3.3.11",
+    "pydantic>=2.14.4",
+    "pymongo>=4.20.3",
+    "python-dotenv>=1.2.5",
+    "rich>=15.0.0",
+    "typer>=0.30.1",
+]
+
+[project.scripts]
+repair-line = "repair_line.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/repair_line/language_model.py" = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["live: needs Ollama with the chat and the embedding model"]
+addopts = "-m 'not live'"
