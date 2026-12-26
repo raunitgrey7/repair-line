@@ -89,7 +89,7 @@ and `CallLog.cases_for_humans` in `store_mongo.py`:
 db.decisions.find({"needs_human": True}).sort([("urgent", -1), ("visit_id", 1)])
 ```
 
-## Decisions I took
+## Decisions
 
 - **No answer:** called twice. Then a human decides, the slot stays reserved until then.
 - **"Actually, I will not be home":** the confirmation is withdrawn and the slot goes to the
@@ -109,14 +109,14 @@ db.decisions.find({"needs_human": True}).sort([("urgent", -1), ("visit_id", 1)])
 | Questions answered or refused correctly | 15 of 15 | `data/eval_faq.jsonl` |
 | A whole evening with ten calls | about 30 seconds on a laptop | [docs/EXAMPLE_RUN.txt](docs/EXAMPLE_RUN.txt) |
 
-I wrote the 30 replies and 15 questions myself, in Hindi, Hinglish and English. None of them is in
-a prompt. It is a small set, so read the numbers as a check, not as a promise for real callers.
+The 30 replies and 15 questions were written for this check, in Hindi, Hinglish and English. None
+of them is in a prompt. It is a small set, so read the numbers as a check, not as a promise for real callers.
 
 The two replies that go wrong: "4 baje ke baad, 6 se pehle" gives no clock time, so the agent asks
 again. "Hello? Hello? Awaaz nahi aa rahi" is read as details instead of unclear, and the agent
 asks again as well. Neither leads to a wrong booking.
 
-**A mistake I found on the way.** At first test case 7 passed for the wrong reason: a package was
+**A mistake found on the way.** At first test case 7 passed for the wrong reason: a package was
 missing, the FAQ search failed every time, and the error was swallowed. Every question went to a
 human, the one that should. Now a failing search is reported as `faq_failed`, and the 15 questions
 include eight that must be answered.
