@@ -131,8 +131,15 @@ Pydantic model that the agent uses, so each one is valid. No model was trained.
 Set `LANGSMITH_TRACING=true` and a key in `.env`. One trace holds a whole call: the key presses,
 each reply with the JSON made from it, and the FAQ passages.
 
-- Successful trace: TRACE_OK
-- Failed trace: TRACE_FAILED. The model was not reachable. The call ends with a human, not with a guess.
+- [Successful trace](https://aws.smith.langchain.com/public/86a83ff7-ef01-4d71-aef4-473ddb0e0016/r): case 5, the customer asks for a full slot and takes another one
+  ([picture](docs/trace_ok.png)).
+- [Failed trace](https://aws.smith.langchain.com/public/11f463b1-080f-478a-b1cf-0bd2534e8806/r/01a2b82b-3ecc-709a-bff7-5ffea56ef123?start_time=2026-12-27T15%3A42%3A51.596492Z): case 1 with a model that is not installed. The model call fails, the retry
+  fails too (both red), and the call ends with a human, not with a guess
+  ([picture](docs/trace_failed.png)).
+
+The free LangSmith plan deletes traces after 14 days, so both are also here as pictures. To repeat the
+failed one: `CHAT_MODEL=not-installed uv run repair-line cases --only 1`. If your LangSmith account is
+in the AWS region, set `LANGSMITH_ENDPOINT` as shown in `.env.example`.
 
 ## Not included
 
